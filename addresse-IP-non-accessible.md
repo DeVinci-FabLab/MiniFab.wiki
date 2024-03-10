@@ -1,0 +1,6 @@
+# Vérifier le WiFi
+Vérifier que votre ordinateur et votre machine soient bien connectés au même réseau WiFi. Les informations de WiFi sont accessible depuis l'écran de contrôle de la machine, où dans le fichier **system.cfg** de la carte BOOT. Redémarrer la machine et attendre avant de tenter la reconnection.
+Si le problème persiste, passer à l'étape suivante.
+
+# Vérifier que l'appareil est connecté au routeur
+Utiliser Angry IP Scanner par exemple pour lister tous les appareils connectés au même routeur que vous. Si vôtre appareil n'est toujours pas visible, vérifier la configuration du WiFi de MiniFab. Si la configuration est correcte mais que l'appareil n'est toujours pas disponible, il est possible que la CB1 rencontre un problème avec linux. Le moyen le plus simple pour résoudre ce problème et d'ouvrir la partition OS de la carte (pour cela il vous faudra un ordinateur linux), récupérer les fichiers de configuration à ..., puis reflasher la carte. Dans le cas où la partition linux a été compromise et n'est pas accessible, veuillez récupérer la configuration depuis une sauvegarde, puis reflasher la carte. 
